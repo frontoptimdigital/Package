@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SEO Audit Service — Full Infographic</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #f5f5f2; color: #1a1a18; line-height: 1.5; }
+  .page { max-width: 900px; margin: 0 auto; background: #fff; padding: 44px 48px 56px; }
+
+  /* HEADER */
+  .header { text-align: center; margin-bottom: 36px; padding-bottom: 28px; border-bottom: 1px solid #e8e6de; }
+  .badge { display: inline-block; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; background: #E6F1FB; color: #185FA5; padding: 4px 14px; border-radius: 20px; margin-bottom: 12px; }
+  .header h1 { font-size: 26px; font-weight: 600; color: #111; margin-bottom: 8px; }
+  .header p { font-size: 14px; color: #666; line-height: 1.65; }
+  .tags { display: flex; justify-content: center; gap: 18px; margin-top: 14px; flex-wrap: wrap; }
+  .tag-item { font-size: 12px; color: #555; display: flex; align-items: center; gap: 6px; }
+  .tag-dot { width: 8px; height: 8px; border-radius: 50%; }
+
+  /* SECTION */
+  .section { margin-bottom: 34px; }
+  .sec-label { font-size: 10px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #999; margin-bottom: 14px; }
+
+  /* HERO */
+  .hero { border: 2px solid #1D9E75; border-radius: 12px; overflow: hidden; margin-bottom: 34px; }
+  .hero-top { background: #0F6E56; padding: 18px 24px; display: flex; align-items: flex-start; gap: 14px; }
+  .hero-star { width: 38px; height: 38px; background: rgba(255,255,255,0.15); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 18px; color: #fff; flex-shrink: 0; }
+  .hero-title { font-size: 16px; font-weight: 600; color: #E1F5EE; margin-bottom: 4px; }
+  .hero-sub { font-size: 12px; color: #9FE1CB; line-height: 1.55; }
+  .hero-body { padding: 20px 24px; }
+  .hero-why { font-size: 13px; color: #555; line-height: 1.7; margin-bottom: 18px; padding: 12px 16px; background: #f4fbf7; border-left: 3px solid #1D9E75; border-radius: 0 8px 8px 0; }
+
+  /* TRACKER */
+  .tracker { border: 1px solid #e8e6de; border-radius: 8px; overflow: hidden; margin-bottom: 18px; }
+  .tracker-header { background: #f7f7f4; padding: 9px 14px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e8e6de; }
+  .tracker-title { font-size: 12px; font-weight: 600; color: #333; }
+  .score-pill { font-size: 11px; font-weight: 600; background: #e1f5ee; color: #0F6E56; padding: 3px 10px; border-radius: 20px; }
+  .tracker-row { display: grid; grid-template-columns: 2fr 1fr 1fr 1.2fr; border-bottom: 1px solid #f0ede6; }
+  .tracker-row:last-child { border-bottom: none; }
+  .tracker-row.thead { background: #fafaf7; }
+  .tc { font-size: 11px; padding: 9px 12px; color: #555; border-right: 1px solid #f0ede6; }
+  .tc:last-child { border-right: none; }
+  .thead .tc { font-weight: 700; color: #999; font-size: 10px; text-transform: uppercase; letter-spacing: 0.07em; }
+  .sev { font-size: 10px; font-weight: 600; padding: 2px 8px; border-radius: 20px; display: inline-block; }
+  .sc { background: #fceaea; color: #9b2c2c; }
+  .sm { background: #fef3e2; color: #7c4b00; }
+  .sl { background: #eaf4e0; color: #2f6b10; }
+  .st-done { font-size: 11px; color: #0F6E56; font-weight: 600; }
+  .st-ip { font-size: 11px; color: #854F0B; }
+  .st-todo { font-size: 11px; color: #aaa; }
+
+  .hero-stats { display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; }
+  .hs { background: #f7f7f4; border-radius: 8px; padding: 14px 12px; text-align: center; }
+  .hs-num { font-size: 20px; font-weight: 700; color: #0F6E56; margin-bottom: 3px; }
+  .hs-label { font-size: 11px; color: #666; line-height: 1.5; }
+
+  /* TOOLS */
+  .tools-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 12px; }
+  .tool-card { border: 1px solid #e8e6de; border-radius: 10px; padding: 14px; }
+  .tool-name { font-size: 12px; font-weight: 700; color: #111; margin-bottom: 8px; padding-bottom: 8px; border-bottom: 1px solid #f0ede6; }
+  .tool-items { display: flex; flex-direction: column; gap: 5px; }
+  .ti { font-size: 11px; color: #555; display: flex; gap: 6px; line-height: 1.5; }
+  .tck { color: #1D9E75; font-weight: 700; flex-shrink: 0; }
+
+  /* PILLARS — screenshot style */
+  .pillars { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .pillar { background: #fff; border: 1px solid #e8e6de; border-radius: 12px; padding: 16px 18px; }
+  .pillar-top { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+  .p-num { font-size: 13px; font-weight: 600; color: #888; }
+  .p-name { font-size: 15px; font-weight: 600; color: #111; }
+  .p-tag { font-size: 10px; font-weight: 600; padding: 3px 10px; border-radius: 20px; margin-left: auto; }
+  .pillar-desc { font-size: 13px; color: #666; line-height: 1.6; margin-bottom: 12px; }
+  .checks { display: flex; flex-direction: column; gap: 6px; }
+  .check { font-size: 12px; color: #444; display: flex; gap: 8px; line-height: 1.5; align-items: flex-start; }
+  .ck { color: #1D9E75; flex-shrink: 0; font-weight: 700; font-size: 13px; }
+
+  /* DELIVERABLES */
+  .deliverables { display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; }
+  .deliv { background: #f7f7f4; border-radius: 8px; padding: 14px 12px; text-align: center; }
+  .deliv-icon { font-size: 22px; margin-bottom: 6px; display: block; }
+  .deliv-label { font-size: 12px; font-weight: 600; color: #111; margin-bottom: 3px; }
+  .deliv-sub { font-size: 11px; color: #666; line-height: 1.5; }
+
+  /* PRICING */
+  .pricing { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; }
+  .plan { border: 1px solid #e8e6de; border-radius: 10px; padding: 16px; }
+  .plan.featured { border: 2px solid #185FA5; }
+  .plan-pop { font-size: 10px; font-weight: 700; background: #E6F1FB; color: #0C447C; padding: 3px 10px; border-radius: 20px; display: inline-block; margin-bottom: 6px; }
+  .plan-name { font-size: 14px; font-weight: 600; color: #111; margin-bottom: 2px; }
+  .plan-price { font-size: 28px; font-weight: 700; color: #185FA5; margin-bottom: 2px; }
+  .plan-pages { font-size: 11px; color: #999; margin-bottom: 10px; }
+  .plan-div { height: 1px; background: #e8e6de; margin-bottom: 10px; }
+  .pf { font-size: 11px; color: #555; display: flex; gap: 6px; line-height: 1.7; }
+  .pck { color: #1D9E75; font-weight: 700; flex-shrink: 0; }
+  .pcx { color: #ccc; flex-shrink: 0; }
+  .t-inc { font-size: 10px; font-weight: 700; background: #e1f5ee; color: #0F6E56; padding: 3px 9px; border-radius: 20px; display: inline-block; margin-top: 10px; }
+
+  /* PROCESS */
+  .process { display: grid; grid-template-columns: repeat(5,1fr); gap: 8px; position: relative; }
+  .process::before { content:''; position:absolute; top:22px; left:10%; width:80%; height:1px; background:#ddd; z-index:0; }
+  .ps { text-align:center; padding:8px 4px; position:relative; z-index:1; }
+  .ps-num { width:32px; height:32px; border-radius:50%; font-size:13px; font-weight:700; display:flex; align-items:center; justify-content:center; margin:0 auto 8px; }
+  .ps-label { font-size:12px; font-weight:600; color:#111; margin-bottom:3px; }
+  .ps-sub { font-size:10px; color:#666; line-height:1.5; }
+
+  /* FAQ */
+  .faq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .faq-item { border: 1px solid #e8e6de; border-radius: 8px; padding: 13px 15px; }
+  .faq-q { font-size: 12px; font-weight: 600; color: #111; margin-bottom: 5px; display: flex; gap: 8px; }
+  .faq-qm { width: 18px; height: 18px; border-radius: 50%; background: #E6F1FB; color: #185FA5; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px; }
+  .faq-a { font-size: 12px; color: #555; line-height: 1.6; padding-left: 26px; }
+
+  /* CTA */
+  .cta { background: #E6F1FB; border-radius: 12px; padding: 22px; text-align: center; }
+  .cta-title { font-size: 15px; font-weight: 600; color: #0C447C; margin-bottom: 6px; }
+  .cta-sub { font-size: 13px; color: #185FA5; line-height: 1.6; }
+  .cta-pills { display: flex; justify-content: center; gap: 16px; margin-top: 12px; flex-wrap: wrap; }
+  .cta-pill { font-size: 11px; color: #185FA5; font-weight: 500; }
+
+  /* FOOTER */
+  .footer { text-align: center; margin-top: 30px; padding-top: 18px; border-top: 1px solid #e8e6de; font-size: 11px; color: #bbb; }
+
+  @media (max-width: 640px) {
+    .page { padding: 24px 18px 36px; }
+    .pillars, .deliverables, .pricing, .faq-grid, .tools-grid { grid-template-columns: 1fr; }
+    .process { grid-template-columns: 1fr 1fr; }
+    .process::before { display: none; }
+  }
+  @media print {
+    body { background: #fff; }
+    .page { padding: 20px; max-width: 100%; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="header">
+    <span class="badge">Service Overview</span>
+    <h1>Data-Driven SEO Audit Report + Live Fix Tracker</h1>
+    <p>Verified with Ahrefs · SEMrush · Google Search Console · Rank Tracker — not guesswork.<br>Google Doc + PDF · Fix Tracker Included · Starting at $29</p>
+    <div class="tags">
+      <div class="tag-item"><div class="tag-dot" style="background:#185FA5"></div>Technical SEO</div>
+      <div class="tag-item"><div class="tag-dot" style="background:#534AB7"></div>On-Page + EEAT</div>
+      <div class="tag-item"><div class="tag-dot" style="background:#0F6E56"></div>AEO / Snippets</div>
+      <div class="tag-item"><div class="tag-dot" style="background:#854F0B"></div>LLM / GEO</div>
+      <div class="tag-item"><div class="tag-dot" style="background:#A32D2D"></div>Backlinks</div>
+      <div class="tag-item"><div class="tag-dot" style="background:#5F5E5A"></div>Competitor Gap</div>
+    </div>
+  </div>
+
+  <!-- HERO FEATURE -->
+  <div class="section">
+    <div class="sec-label">Hero feature — included in every plan</div>
+    <div class="hero">
+      <div class="hero-top">
+        <div class="hero-star">★</div>
+        <div>
+          <div class="hero-title">Live SEO Fix Tracker — Google Sheet delivered with every report</div>
+          <div class="hero-sub">Every issue listed with severity, traffic impact score, one-line plain-English fix, and a live status column. Your SEO health score updates automatically as you resolve issues.</div>
+        </div>
+      </div>
+      <div class="hero-body">
+        <div class="hero-why">Most SEO audits give you a PDF with 50+ issues and no guidance on what to do first. The Fix Tracker solves this — issues sorted by real impact, written in plain English, with a progress system so you always know where you stand. Pro and Agency orders also include a 30-day personal check-in.</div>
+        <div class="tracker">
+          <div class="tracker-header"><div class="tracker-title">SEO Fix Tracker — yourdomain.com</div><div class="score-pill">Health: 61 → 89 potential</div></div>
+          <div class="tracker-row thead"><div class="tc">Issue</div><div class="tc">Severity</div><div class="tc">Status</div><div class="tc">Traffic impact</div></div>
+          <div class="tracker-row"><div class="tc" style="color:#222">3 pages returning 404 — linked from homepage</div><div class="tc"><span class="sev sc">Critical</span></div><div class="tc"><span class="st-done">✓ Fixed</span></div><div class="tc" style="font-size:11px;color:#0F6E56;font-weight:600">High</div></div>
+          <div class="tracker-row"><div class="tc" style="color:#222">FAQ schema missing on 8 blog posts</div><div class="tc"><span class="sev sc">Critical</span></div><div class="tc"><span class="st-ip">In progress</span></div><div class="tc" style="font-size:11px;color:#0F6E56;font-weight:600">High</div></div>
+          <div class="tracker-row"><div class="tc" style="color:#222">Author bio missing credentials — 12 pages</div><div class="tc"><span class="sev sm">Moderate</span></div><div class="tc"><span class="st-todo">To do</span></div><div class="tc" style="font-size:11px;color:#854F0B">Mid</div></div>
+          <div class="tracker-row"><div class="tc" style="color:#222">LCP 3.2s on mobile — hero image unoptimized</div><div class="tc"><span class="sev sm">Moderate</span></div><div class="tc"><span class="st-todo">To do</span></div><div class="tc" style="font-size:11px;color:#854F0B">Mid</div></div>
+          <div class="tracker-row"><div class="tc" style="color:#222">Meta titles missing on 5 category pages</div><div class="tc"><span class="sev sl">Low</span></div><div class="tc"><span class="st-todo">To do</span></div><div class="tc" style="font-size:11px;color:#aaa">Low</div></div>
+        </div>
+        <div class="hero-stats">
+          <div class="hs"><div class="hs-num">30 days</div><div class="hs-label">Personal follow-up to verify top 5 fixes are done</div></div>
+          <div class="hs"><div class="hs-num">Live score</div><div class="hs-label">Health score updates as you mark issues resolved</div></div>
+          <div class="hs"><div class="hs-num">Plain English</div><div class="hs-label">Every issue has a one-line action — zero jargon</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOOLS -->
+  <div class="section">
+    <div class="sec-label">Tools used — cross-verified data, not guesswork</div>
+    <div class="tools-grid">
+      <div class="tool-card">
+        <div class="tool-name">Ahrefs Premium</div>
+        <div class="tool-items">
+          <div class="ti"><span class="tck">✓</span>Full site audit crawl</div>
+          <div class="ti"><span class="tck">✓</span>Backlink profile analysis</div>
+          <div class="ti"><span class="tck">✓</span>Content Gap vs. competitors</div>
+          <div class="ti"><span class="tck">✓</span>Link Intersect outreach list</div>
+          <div class="ti"><span class="tck">✓</span>Broken link recovery</div>
+          <div class="ti"><span class="tck">✓</span>Organic keyword export</div>
+        </div>
+      </div>
+      <div class="tool-card">
+        <div class="tool-name">SEMrush Premium</div>
+        <div class="tool-items">
+          <div class="ti"><span class="tck">✓</span>On-Page SEO Checker</div>
+          <div class="ti"><span class="tck">✓</span>SERP Features tracker</div>
+          <div class="ti"><span class="tck">✓</span>Backlink Toxicity Audit</div>
+          <div class="ti"><span class="tck">✓</span>Competitor traffic data</div>
+          <div class="ti"><span class="tck">✓</span>Topic & PAA research</div>
+          <div class="ti"><span class="tck">✓</span>Position tracking</div>
+        </div>
+      </div>
+      <div class="tool-card">
+        <div class="tool-name">Google Search Console</div>
+        <div class="tool-items">
+          <div class="ti"><span class="tck">✓</span>Real clicks & impressions</div>
+          <div class="ti"><span class="tck">✓</span>Index coverage issues</div>
+          <div class="ti"><span class="tck">✓</span>Core Web Vitals (real users)</div>
+          <div class="ti"><span class="tck">✓</span>Sitemap submitted vs. indexed</div>
+          <div class="ti"><span class="tck">✓</span>CTR & query-level data</div>
+          <div class="ti"><span class="tck">✓</span>Manual action alerts</div>
+        </div>
+      </div>
+      <div class="tool-card">
+        <div class="tool-name">Rank Tracker</div>
+        <div class="tool-items">
+          <div class="ti"><span class="tck">✓</span>Live ranking positions</div>
+          <div class="ti"><span class="tck">✓</span>SERP features per keyword</div>
+          <div class="ti"><span class="tck">✓</span>Competitor rank movement</div>
+          <div class="ti"><span class="tck">✓</span>Ranking volatility signals</div>
+          <div class="ti"><span class="tck">✓</span>Local pack tracking</div>
+          <div class="ti"><span class="tck">✓</span>Featured snippet monitoring</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PILLARS -->
+  <div class="section">
+    <div class="sec-label">6 audit pillars — what gets checked</div>
+    <div class="pillars">
+
+      <div class="pillar">
+        <div class="pillar-top">
+          <span class="p-num">1</span>
+          <span class="p-name">Technical SEO</span>
+          <span class="p-tag" style="background:#E6F1FB;color:#0C447C">Foundation</span>
+        </div>
+        <div class="pillar-desc">Structural health of your site — crawlability, indexation, speed, and mobile setup.</div>
+        <div class="checks">
+          <div class="check"><span class="ck">✓</span>Crawlability & indexation errors</div>
+          <div class="check"><span class="ck">✓</span>Broken links & redirect chains</div>
+          <div class="check"><span class="ck">✓</span>Robots.txt & sitemap health</div>
+          <div class="check"><span class="ck">✓</span>HTTPS & mobile configuration</div>
+          <div class="check"><span class="ck">✓</span>Duplicate content & canonicals</div>
+          <div class="check"><span class="ck">✓</span>Core Web Vitals (Pro/Agency)</div>
+          <div class="check"><span class="ck">✓</span>JavaScript rendering issues</div>
+          <div class="check"><span class="ck">✓</span>Orphan pages & internal link depth</div>
+          <div class="check"><span class="ck">✓</span>Pagination & hreflang setup</div>
+          <div class="check"><span class="ck">✓</span>Server errors — 4xx / 5xx full audit</div>
+        </div>
+      </div>
+
+      <div class="pillar">
+        <div class="pillar-top">
+          <span class="p-num">2</span>
+          <span class="p-name">On-Page SEO + EEAT</span>
+          <span class="p-tag" style="background:#EEEDFE;color:#3C3489">Authority</span>
+        </div>
+        <div class="pillar-desc">Expertise, trust, and content quality signals that Google's Quality Raters evaluate manually.</div>
+        <div class="checks">
+          <div class="check"><span class="ck">✓</span>Title tags & meta descriptions</div>
+          <div class="check"><span class="ck">✓</span>Heading structure (H1–H6)</div>
+          <div class="check"><span class="ck">✓</span>Author bio & credential signals</div>
+          <div class="check"><span class="ck">✓</span>Trust signals — contact, policy, reviews</div>
+          <div class="check"><span class="ck">✓</span>Internal linking & anchor diversity</div>
+          <div class="check"><span class="ck">✓</span>Content depth vs. top competitors</div>
+          <div class="check"><span class="ck">✓</span>EEAT score per dimension (E/E/A/T)</div>
+          <div class="check"><span class="ck">✓</span>Thin content & cannibalization check</div>
+          <div class="check"><span class="ck">✓</span>Keyword placement & LSI coverage</div>
+          <div class="check"><span class="ck">✓</span>Readability & content freshness audit</div>
+        </div>
+      </div>
+
+      <div class="pillar">
+        <div class="pillar-top">
+          <span class="p-num">3</span>
+          <span class="p-name">AEO / Answer Engine</span>
+          <span class="p-tag" style="background:#E1F5EE;color:#085041">Visibility</span>
+        </div>
+        <div class="pillar-desc">Getting your content featured in snippets, PAA boxes, voice search, and rich results.</div>
+        <div class="checks">
+          <div class="check"><span class="ck">✓</span>Featured snippet opportunities</div>
+          <div class="check"><span class="ck">✓</span>People Also Ask coverage gaps</div>
+          <div class="check"><span class="ck">✓</span>FAQ schema + code fix examples</div>
+          <div class="check"><span class="ck">✓</span>Question-format content analysis</div>
+          <div class="check"><span class="ck">✓</span>Voice search alignment (50-word answers)</div>
+          <div class="check"><span class="ck">✓</span>Rich results eligibility check</div>
+          <div class="check"><span class="ck">✓</span>HowTo & Article schema audit</div>
+          <div class="check"><span class="ck">✓</span>SERP features gap (SEMrush data)</div>
+          <div class="check"><span class="ck">✓</span>Snippet rewrite recommendations (top 3)</div>
+          <div class="check"><span class="ck">✓</span>Zero-click keyword opportunities</div>
+        </div>
+      </div>
+
+      <div class="pillar">
+        <div class="pillar-top">
+          <span class="p-num">4</span>
+          <span class="p-name">LLM / GEO</span>
+          <span class="p-tag" style="background:#FAEEDA;color:#633806">AI-Ready</span>
+        </div>
+        <div class="pillar-desc">Whether your brand appears as a cited source in ChatGPT, Perplexity, and Google AI Overviews.</div>
+        <div class="checks">
+          <div class="check"><span class="ck">✓</span>ChatGPT & Perplexity citation check</div>
+          <div class="check"><span class="ck">✓</span>Google AI Overview visibility test</div>
+          <div class="check"><span class="ck">✓</span>Bing Copilot presence audit</div>
+          <div class="check"><span class="ck">✓</span>Entity optimization — Wikidata, LinkedIn</div>
+          <div class="check"><span class="ck">✓</span>Brand definition consistency check</div>
+          <div class="check"><span class="ck">✓</span>GEO readiness score (Not Visible → Established)</div>
+          <div class="check"><span class="ck">✓</span>Citation-worthy content assessment</div>
+          <div class="check"><span class="ck">✓</span>Quotable stats & definitions audit</div>
+          <div class="check"><span class="ck">✓</span>3 recommended AI-citation assets to create</div>
+          <div class="check"><span class="ck">✓</span>Google Knowledge Panel status check</div>
+        </div>
+      </div>
+
+      <div class="pillar">
+        <div class="pillar-top">
+          <span class="p-num">5</span>
+          <span class="p-name">Backlink Profile</span>
+          <span class="p-tag" style="background:#FCEBEB;color:#791F1F">Pro / Agency</span>
+        </div>
+        <div class="pillar-desc">Full off-page authority audit — link quality, toxic domains, lost links, and outreach gaps.</div>
+        <div class="checks">
+          <div class="check"><span class="ck">✓</span>Referring domains & DR distribution</div>
+          <div class="check"><span class="ck">✓</span>Anchor text profile & over-optimisation risk</div>
+          <div class="check"><span class="ck">✓</span>Toxic & spammy link detection (SEMrush)</div>
+          <div class="check"><span class="ck">✓</span>Disavow candidates identified</div>
+          <div class="check"><span class="ck">✓</span>Lost links (last 90 days) — recovery list</div>
+          <div class="check"><span class="ck">✓</span>Link velocity — natural vs. spike pattern</div>
+          <div class="check"><span class="ck">✓</span>Link Intersect — competitors' links you're missing</div>
+          <div class="check"><span class="ck">✓</span>Top 10 outreach targets ranked by priority</div>
+          <div class="check"><span class="ck">✓</span>Topical relevance of linking domains</div>
+          <div class="check"><span class="ck">✓</span>Internal link equity to money pages</div>
+        </div>
+      </div>
+
+      <div class="pillar">
+        <div class="pillar-top">
+          <span class="p-num">6</span>
+          <span class="p-name">Competitor Gap Analysis</span>
+          <span class="p-tag" style="background:#F1EFE8;color:#444441">Pro / Agency</span>
+        </div>
+        <div class="pillar-desc">Side-by-side breakdown of where your top 3 competitors outrank you — and how to close the gap.</div>
+        <div class="checks">
+          <div class="check"><span class="ck">✓</span>Top 3 organic competitors identified</div>
+          <div class="check"><span class="ck">✓</span>Keyword gap — top 10 opportunities</div>
+          <div class="check"><span class="ck">✓</span>Content gap — missing topics & page types</div>
+          <div class="check"><span class="ck">✓</span>Competitor backlink advantages summarised</div>
+          <div class="check"><span class="ck">✓</span>SERP feature gaps (SEMrush Tracking)</div>
+          <div class="check"><span class="ck">✓</span>Traffic share analysis per competitor</div>
+          <div class="check"><span class="ck">✓</span>Top competitor pages by organic traffic</div>
+          <div class="check"><span class="ck">✓</span>90-day content + link plan to compete</div>
+          <div class="check"><span class="ck">✓</span>Quick-win vs. long-term opportunity split</div>
+          <div class="check"><span class="ck">✓</span>Priority score per gap opportunity</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- DELIVERABLES -->
+  <div class="section">
+    <div class="sec-label">What you receive</div>
+    <div class="deliverables">
+      <div class="deliv"><span class="deliv-icon">📄</span><div class="deliv-label">Google Doc report</div><div class="deliv-sub">Organized by pillar, fully editable and shareable with your team</div></div>
+      <div class="deliv"><span class="deliv-icon">📥</span><div class="deliv-label">PDF download</div><div class="deliv-sub">Clean print-ready version for records, clients, or stakeholders</div></div>
+      <div class="deliv"><span class="deliv-icon">📊</span><div class="deliv-label">Live Fix Tracker</div><div class="deliv-sub">Google Sheet with severity, impact score, and live health score</div></div>
+      <div class="deliv"><span class="deliv-icon">🎯</span><div class="deliv-label">Priority fix list</div><div class="deliv-sub">Critical → Moderate → Low with effort estimate per fix</div></div>
+      <div class="deliv"><span class="deliv-icon">🗓️</span><div class="deliv-label">90-day action plan</div><div class="deliv-sub">Pro/Agency: weekly roadmap for fixes, content, and links</div></div>
+      <div class="deliv"><span class="deliv-icon">🏷️</span><div class="deliv-label">White-label report</div><div class="deliv-sub">Agency: your branding on both the report and Fix Tracker</div></div>
+    </div>
+  </div>
+
+  <!-- PRICING -->
+  <div class="section">
+    <div class="sec-label">Pricing tiers</div>
+    <div class="pricing">
+      <div class="plan">
+        <div class="plan-name">Starter</div>
+        <div class="plan-price">$29</div>
+        <div class="plan-pages">Up to 10 pages · 3 day delivery</div>
+        <div class="plan-div"></div>
+        <div class="pf"><span class="pck">✓</span>Pillars 1–4 (Tech, On-Page, AEO, LLM)</div>
+        <div class="pf"><span class="pck">✓</span>Ahrefs + SEMrush + GSC verified</div>
+        <div class="pf"><span class="pck">✓</span>Google Doc + PDF report</div>
+        <div class="pf"><span class="pck">✓</span>Live Fix Tracker</div>
+        <div class="pf"><span class="pck">✓</span>Priority fix list (Critical/Moderate/Low)</div>
+        <div class="pf"><span class="pcx">–</span>Backlink profile audit</div>
+        <div class="pf"><span class="pcx">–</span>Competitor gap report</div>
+        <div class="pf"><span class="pcx">–</span>90-day action plan</div>
+        <div class="pf"><span class="pcx">–</span>30-day check-in</div>
+        <span class="t-inc">Fix Tracker included</span>
+      </div>
+      <div class="plan featured">
+        <div class="plan-pop">Most popular</div>
+        <div class="plan-name">Professional</div>
+        <div class="plan-price">$59</div>
+        <div class="plan-pages">Up to 30 pages · 5 day delivery</div>
+        <div class="plan-div"></div>
+        <div class="pf"><span class="pck">✓</span>All 6 pillars + Core Web Vitals</div>
+        <div class="pf"><span class="pck">✓</span>All 4 tools — Ahrefs, SEMrush, GSC, Rank Tracker</div>
+        <div class="pf"><span class="pck">✓</span>Google Doc + PDF report</div>
+        <div class="pf"><span class="pck">✓</span>Live Fix Tracker</div>
+        <div class="pf"><span class="pck">✓</span>Backlink profile full audit</div>
+        <div class="pf"><span class="pck">✓</span>Competitor gap report (top 3)</div>
+        <div class="pf"><span class="pck">✓</span>90-day SEO action plan</div>
+        <div class="pf"><span class="pck">✓</span>30-day personal check-in</div>
+        <div class="pf"><span class="pck">✓</span>1 free revision</div>
+        <span class="t-inc">Tracker + check-in included</span>
+      </div>
+      <div class="plan">
+        <div class="plan-name">Agency</div>
+        <div class="plan-price">$99</div>
+        <div class="plan-pages">Unlimited pages · 7 day delivery</div>
+        <div class="plan-div"></div>
+        <div class="pf"><span class="pck">✓</span>Everything in Professional</div>
+        <div class="pf"><span class="pck">✓</span>All 4 tools — full depth analysis</div>
+        <div class="pf"><span class="pck">✓</span>White-label report + Fix Tracker</div>
+        <div class="pf"><span class="pck">✓</span>Executive 1-page summary</div>
+        <div class="pf"><span class="pck">✓</span>Competitor gap (top 3 full breakdown)</div>
+        <div class="pf"><span class="pck">✓</span>90-day action plan</div>
+        <div class="pf"><span class="pck">✓</span>30-day check-in + priority turnaround</div>
+        <div class="pf"><span class="pck">✓</span>1 free revision</div>
+        <span class="t-inc">White-label tracker included</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROCESS -->
+  <div class="section">
+    <div class="sec-label">How it works — 5 steps</div>
+    <div class="process">
+      <div class="ps"><div class="ps-num" style="background:#E6F1FB;color:#0C447C">1</div><div class="ps-label">Order</div><div class="ps-sub">PM with URL, niche & top 3 competitors</div></div>
+      <div class="ps"><div class="ps-num" style="background:#E6F1FB;color:#0C447C">2</div><div class="ps-label">Data pull</div><div class="ps-sub">Ahrefs, SEMrush, GSC, Rank Tracker</div></div>
+      <div class="ps"><div class="ps-num" style="background:#E6F1FB;color:#0C447C">3</div><div class="ps-label">Analysis</div><div class="ps-sub">Cross-verified, prioritised, written clearly</div></div>
+      <div class="ps"><div class="ps-num" style="background:#E6F1FB;color:#0C447C">4</div><div class="ps-label">Delivery</div><div class="ps-sub">Doc + PDF + Tracker to your email</div></div>
+      <div class="ps"><div class="ps-num" style="background:#e1f5ee;color:#085041">5</div><div class="ps-label">Check-in</div><div class="ps-sub">30-day follow-up (Pro/Agency)</div></div>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <div class="section">
+    <div class="sec-label">Frequently asked questions</div>
+    <div class="faq-grid">
+      <div class="faq-item"><div class="faq-q"><span class="faq-qm">Q</span>What tools do you actually use?</div><div class="faq-a">Ahrefs Premium, SEMrush Premium, Google Search Console, and Rank Tracker — all four cross-verified per report. Not one tool, not guesswork.</div></div>
+      <div class="faq-item"><div class="faq-q"><span class="faq-qm">Q</span>Is this just a tool export?</div><div class="faq-a">No. Tool data is the input — the report is the output. Every issue is manually interpreted, prioritised, and written in plain English with a specific fix.</div></div>
+      <div class="faq-item"><div class="faq-q"><span class="faq-qm">Q</span>What exactly is the Fix Tracker?</div><div class="faq-a">A Google Sheet with every issue from the report — severity rated, traffic impact scored, one-line fix, and a status column. Health score updates as you tick things off.</div></div>
+      <div class="faq-item"><div class="faq-q"><span class="faq-qm">Q</span>Do I need to share any access?</div><div class="faq-a">Just your URL, niche, and top 3 competitors. GSC read-only access is optional — it adds real traffic data but is not required to order.</div></div>
+      <div class="faq-item"><div class="faq-q"><span class="faq-qm">Q</span>What does the 30-day check-in include?</div><div class="faq-a">I review your Fix Tracker 30 days after delivery, confirm the top 5 critical fixes are done, and flag anything new that needs attention.</div></div>
+      <div class="faq-item"><div class="faq-q"><span class="faq-qm">Q</span>Can Agency reports go to my clients?</div><div class="faq-a">Yes. Agency tier includes full white-label rights for both the report and Fix Tracker. Add your branding and send directly — no attribution needed.</div></div>
+      <div class="faq-item"><div class="faq-q"><span class="faq-qm">Q</span>How is LLM/GEO visibility checked?</div><div class="faq-a">I manually test 10+ relevant queries in ChatGPT, Perplexity, and Google AI Overviews and record whether your brand or content is cited as a source.</div></div>
+      <div class="faq-item"><div class="faq-q"><span class="faq-qm">Q</span>Can I upgrade my plan after ordering?</div><div class="faq-a">Yes — pay the difference and the scope expands immediately. Most Starter buyers upgrade to Pro once they see the report depth.</div></div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta">
+    <div class="cta-title">To order — reply below or PM with your website URL + preferred plan</div>
+    <div class="cta-sub">GSC read-only access optional but recommended · Every order includes the Live Fix Tracker</div>
+    <div class="cta-pills">
+      <span class="cta-pill">Limited slots per week</span>
+      <span class="cta-pill">·</span>
+      <span class="cta-pill">Revision on Pro & Agency</span>
+      <span class="cta-pill">·</span>
+      <span class="cta-pill">30-day check-in on Pro & Agency</span>
+      <span class="cta-pill">·</span>
+      <span class="cta-pill">White-label on Agency</span>
+    </div>
+  </div>
+
+  <div class="footer">Professional SEO Audit Service · Ahrefs · SEMrush · GSC · Rank Tracker · Live Fix Tracker Included · From $29</div>
+
+</div>
+</body>
+</html>
